@@ -1,14 +1,12 @@
 ## References for testing
 
-[Testing Async Functions](https://github.com/matai-2019/code-from-class/tree/master/s02e01-2)
+[Testing Async Functions](https://github.com/pohutukawa-2019/code-from-class/blob/master/w2d1-2)
 
-[Testing Routes with Supertest Cheerio](https://github.com/matai-2019/code-from-class/tree/master/s02e02-3)
+[Testing Routes with Supertest Cheerio](https://github.com/pohutukawa-2019/code-from-class/blob/master/w2d4-1)
 
-[Testing DB Functions](https://github.com/matai-2019/code-from-class/tree/master/s03e02-2)
+[Testing DB Functions](https://github.com/pohutukawa-2019/code-from-class/blob/master/w3d3-2)
 
-[Testing React components with Enzyme](https://github.com/matai-2019/code-from-class/tree/master/s04e02-2)
-
-[Testing Action Creators and Reducers](https://github.com/matai-2019/code-from-class/tree/master/s06e01-2)
+[Testing Action Creators and Reducers](https://github.com/pohutukawa-2019/code-from-class/blob/master/w6d1-2)
 
 ***
-Also worth looking at: [fullstack-testing](https://github.com/matai-2019/fullstack-testing)
+Also worth looking at: [fullstack-testing](https://github.com/pohutukawa-2019/fullstack-testing)
