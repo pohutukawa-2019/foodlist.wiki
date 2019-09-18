@@ -1,7 +1,7 @@
 ## When beginning a ticket
 
 1. Assign yourself to the ticket.
-1. Read the *whole* ticket, then check the [Wiki](https://github.com/matai-2019/foodlist/wiki) if additional information is required.
+1. Read the *whole* ticket, then check the [Wiki](https://github.com/pohutukawa-2019/foodlist/wiki) if additional information is required.
 1. If you need any further clarification about how the ticket should be worked on, speak to one of your lead developers.
 1. When you feel you have all the information needed to commence development, move the ticket to **In Progress**.
 1. `git pull` latest on the `development` branch.
