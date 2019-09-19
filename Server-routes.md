@@ -7,12 +7,12 @@ Returns the list of foods for populating the main page, e.g:
   {
     "id": 1,
     "name": "Lamb",
-    "category_id": 5
+    "categoryId": 5
   },
   {
     "id": 3,
     "name": "Peanut",
-    "category_id": 2
+    "categoryId": 2
   },
   ...
 ]
@@ -25,8 +25,8 @@ Returns a detailed object for the given `id`, e.g:
   "id": 3,
   "name": "Turkey",
   "category": "Meat",
-  "carbon_output": 403,
-  "water_usage": 52
+  "carbonOutput": 403,
+  "waterUsage": 52
 }
 ```
 
@@ -38,8 +38,8 @@ Edits a detailed object for the given `id`.
   "id": 3,
   "name": "Turkey",
   "category_id": 1,
-  "carbon_output": 1000
-  "water_usage": 57
+  "carbonOutput": 1000
+  "waterUsage": 57
 }
 ```
 
@@ -62,8 +62,8 @@ Creates a new food.
 {
   "name": "Dragonfruit",
   "category_id": 1,
-  "carbon_output": 101,
-  "water_usage": 88
+  "carbonOutput": 101,
+  "waterUsage": 88
 }
 ```
 
