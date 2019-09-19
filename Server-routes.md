@@ -72,22 +72,7 @@ Response:
 { "id": 28 } 
 ```
 
-## Following routes prefixed with `/api/v1/category`
-
-### GET `/`
-Returns the list of foods groups, e.g:
-```js
-[
-  { id: 1, name: 'Fruits' },
-  { id: 2, name: 'Vegetables' },
-  { id: 3, name: 'Grains, beans, and legumes' },
-  { id: 4, name: 'Fish' },
-  { id: 5, name: 'Meat' },
-  { id: 6, name: 'Animal byproducts' }
-]
-```
-
-### GET `/:categoryName`
+### GET `/category/:categoryName`
 Returns all the foods from a particular category, e.g:
 ```js
 [
@@ -103,26 +88,17 @@ Returns all the foods from a particular category, e.g:
 ]
 ```
 
-## Following routes prefixed with `/api/v1/levels`
+## Following routes prefixed with `/api/v1/categories`
 
-### GET `/carbon`
-Returns the list of carbon output levels for colouring lists, e.g:
+### GET `/`
+Returns the list of foods groups, e.g:
 ```js
 [
-  { id: 1, name: 'Low', color: 'green' },
-  { id: 2, name: 'Medium', color: 'yellow' },
-  { id: 3, name: 'High', color: 'orange' },
-  { id: 4, name: 'Extreme', color: 'red' }
-]
-```
-
-### GET `/water`
-Returns the list of water usage levels for colouring lists, e.g:
-```js
-[
-  { id: 1, name: 'Low', color: 'lightblue' },
-  { id: 2, name: 'Medium', color: 'blue' },
-  { id: 3, name: 'High', color: 'mediumblue' },
-  { id: 4, name: 'Extreme', color: 'midnightblue' }
+  { id: 1, name: 'Fruits' },
+  { id: 2, name: 'Vegetables' },
+  { id: 3, name: 'Grains, beans, and legumes' },
+  { id: 4, name: 'Fish' },
+  { id: 5, name: 'Meat' },
+  { id: 6, name: 'Animal byproducts' }
 ]
 ```
