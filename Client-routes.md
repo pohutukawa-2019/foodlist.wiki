@@ -11,5 +11,5 @@ Shows `FoodDetails` component of individual food item
 Shows `EditFood` component of individual food item with details populated and ready to edit
 
 ### `/new`
-Shows `NewFood` component of individual food item
+Shows `AddFood` component of individual food item
 
